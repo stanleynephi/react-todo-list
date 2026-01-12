@@ -1,0 +1,71 @@
+/* Individual todo item */
+.items {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.6rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* Hover effect */
+.items:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Label and checkbox */
+.items label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  color: #111827;
+  cursor: pointer;
+}
+
+/* Checkbox */
+.items input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+/* Completed todo */
+.items.completed label {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* Base button */
+.btn {
+  padding: 0.4rem 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* Delete button */
+.btn-danger {
+  background-color: #ef4444;
+  color: #ffffff;
+  border-radius: 6px;
+}
+
+.btn-danger:hover {
+  background-color: #b91c1c;
+  color: white;
+  border-radius: 0px;
+  transform: scale(1.05);
+}
+
+.btn-danger:active {
+  transform: scale(0.95);
+}
